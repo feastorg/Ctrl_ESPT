@@ -1,4 +1,4 @@
-project_name: "Loaf ESPT"
+project_name: "Ctrl ESPT"
 output_dir: "Generated"
 artifacts:
   - Schematic.pdf

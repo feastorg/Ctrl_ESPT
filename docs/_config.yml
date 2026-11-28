@@ -1,7 +1,7 @@
-title: Loaf_ESPT
+title: Ctrl_ESPT
 description: >
-  A FEASTorg project page for Loaf ESPT.
-baseurl: "/Loaf_ESPT"
+  A FEASTorg project page for Ctrl ESPT.
+baseurl: "/Ctrl_ESPT"
 url: "https://feastorg.github.io"
 
 remote_theme: pmarsceill/just-the-docs
@@ -39,7 +39,7 @@ defaults:
 
 just_the_docs:
   logo:
-    alt: "Loaf ESPT"
+    alt: "Ctrl ESPT"
   show_nav_level: 2
   collections:
     enable: false

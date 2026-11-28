@@ -1,10 +1,10 @@
 ---
-title: "Loaf ESPT Documentation"
-description: "Overview and entry page for Loaf ESPT project documentation."
+title: "Ctrl ESPT Documentation"
+description: "Overview and entry page for Ctrl ESPT project documentation."
 nav_exclude: true
 ---
 
-Welcome to the Loaf ESPT project documentation.
+Welcome to the Ctrl ESPT project documentation.
 
 ## Board Renders
 

@@ -4,9 +4,9 @@ id: loaf-espt
 name: ESP32 Thing Plus Controller Loaf
 summary: Controller Loaf carrying a SparkFun ESP32 Thing Plus, chaining onto a backplane.
 role: controller
-status: development
+status: retired
 hardware:
-  hw_gen_current: 3
+  hw_gen_current: 2
   interface: SI1
   pcb:
     layers: 2
